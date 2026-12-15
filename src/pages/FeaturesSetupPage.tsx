@@ -112,7 +112,7 @@ export default function FeaturesSetupPage() {
 
           <div className="w-full max-w-3xl bg-card text-card-foreground rounded-[var(--radius-card)] p-6 sm:p-8 border border-border shadow-xs text-center sm:text-left">
             <p className="text-[length:var(--text-body-lg)] leading-relaxed text-foreground font-medium">
-              In Lio, press T or open webapp to type a command (or just talk by voice). Here's everything Lio can do and how to turn it on.
+              In Lio, press T to type — or just use your voice. To open the web app, type or say &quot;open web app&quot;; it opens in Chrome (or Edge). Below is everything Lio can do and how to turn it on.
             </p>
           </div>
         </Reveal>
