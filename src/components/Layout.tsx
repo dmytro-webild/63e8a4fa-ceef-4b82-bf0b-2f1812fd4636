@@ -10,24 +10,28 @@ export default function Layout() {
           brand="Lio"
           navItems={[
             {
+              name: "Features & Setup",
+              href: "/features-setup"
+            },
+            {
               name: "Features",
-              href: "#services"
+              href: "/#services"
             },
             {
               name: "Workflow",
-              href: "#product"
+              href: "/#product"
             },
             {
               name: "Showcase",
-              href: "#gallery-tilt-cards"
+              href: "/#gallery-tilt-cards"
             },
             {
               name: "Pricing",
-              href: "#pricing"
+              href: "/#pricing"
             },
             {
               name: "FAQ",
-              href: "#faq-tray-accordion-1"
+              href: "/#faq-tray-accordion-1"
             }
           ]}
           cta={{
@@ -54,15 +58,15 @@ export default function Layout() {
                 },
                 {
                   text: "Features",
-                  href: "#services"
+                  href: "/#services"
                 },
                 {
                   text: "How It Works",
-                  href: "#product"
+                  href: "/#product"
                 },
                 {
                   text: "Free Trial",
-                  href: "#pricing"
+                  href: "/#pricing"
                 }
               ]
             },
@@ -70,16 +74,20 @@ export default function Layout() {
               title: "Setup",
               links: [
                 {
+                  text: "Features & Setup Guide",
+                  href: "/features-setup"
+                },
+                {
                   text: "Getting Started",
-                  href: "#home"
+                  href: "/#home"
                 },
                 {
                   text: "OpenAI Key Setup",
-                  href: "#faq-tray-accordion-1"
+                  href: "/#faq-tray-accordion-1"
                 },
                 {
                   text: "FAQ",
-                  href: "#faq-tray-accordion-1"
+                  href: "/#faq-tray-accordion-1"
                 }
               ]
             },
@@ -88,15 +96,15 @@ export default function Layout() {
               links: [
                 {
                   text: "3D Exporting",
-                  href: "#services"
+                  href: "/#services"
                 },
                 {
                   text: "Telegram Bot",
-                  href: "#services"
+                  href: "/#services"
                 },
                 {
                   text: "Maker Gallery",
-                  href: "#gallery-tilt-cards"
+                  href: "/#gallery-tilt-cards"
                 }
               ]
             },
