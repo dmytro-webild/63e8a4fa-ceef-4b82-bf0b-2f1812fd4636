@@ -31,8 +31,8 @@ export default function Layout() {
             }
           ]}
           cta={{
-            text: "Try Lio free",
-            href: "#pricing"
+            text: "Email us to get Lio free",
+            href: "mailto:liobot56@gmail.com?subject=Send%20me%20Lio"
           }}
           introDelay={1.2}
         />
@@ -49,8 +49,8 @@ export default function Layout() {
               title: "Product",
               links: [
                 {
-                  text: "Download Beta",
-                  href: "#pricing"
+                  text: "Email us to get Lio free",
+                  href: "mailto:liobot56@gmail.com?subject=Send%20me%20Lio"
                 },
                 {
                   text: "Features",
@@ -104,8 +104,8 @@ export default function Layout() {
               title: "Contact",
               links: [
                 {
-                  text: "support@lio.app",
-                  href: "mailto:support@lio.app"
+                  text: "liobot56@gmail.com",
+                  href: "mailto:liobot56@gmail.com?subject=Send%20me%20Lio"
                 },
                 {
                   text: "Support Desk",

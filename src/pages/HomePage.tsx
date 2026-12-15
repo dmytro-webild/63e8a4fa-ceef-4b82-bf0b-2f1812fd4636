@@ -22,12 +22,13 @@ export default function HomePage() {
       <div id="home" data-webild-section="HeroBoardFrame" data-webild-section-id="HeroBoardFrame-1" data-section="home">
         <HeroBoardFrame
           className="bg-transparent"
-          tag="Windows App · Beta"
+          tag="Email liobot56@gmail.com and we'll send you Lio free · Windows · Beta · Bring your own OpenAI key"
+          smallLine="Email liobot56@gmail.com and we'll send you Lio free · Windows · Beta · Bring your own OpenAI key"
           title="Lio, your AI building assistant"
           description="Describe what you want to build. Lio designs 3D-printable parts and keeps your workshop organized."
           primaryButton={{
-            text: "Try Lio free",
-            href: "#pricing"
+            text: "Email us to get Lio free",
+            href: "mailto:liobot56@gmail.com?subject=Send%20me%20Lio"
           }}
           imageSrc="https://img.b2bpic.net/free-photo/designer-using-3d-printer_23-2150942012.jpg"
           imageAlt="designer using a 3d printer"
@@ -218,12 +219,12 @@ export default function HomePage() {
         <StatementDarkPanelBoard
           title="Ready to start your next 3D project?"
           primaryCta={{
-            text: "Download Beta",
-            href: "#pricing"
+            text: "Email us to get Lio free",
+            href: "mailto:liobot56@gmail.com?subject=Send%20me%20Lio"
           }}
           secondaryCta={{
             text: "Contact Support",
-            href: "mailto:support@lio.app"
+            href: "mailto:liobot56@gmail.com?subject=Send%20me%20Lio"
           }}
           imageSrc="https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894556.jpg"
           imageAlt="close up of perforated fabric"
@@ -232,7 +233,7 @@ export default function HomePage() {
 
       <div id="pricing" data-webild-section="PricingTrayPlans" data-webild-section-id="PricingTrayPlans-1" data-section="pricing">
         <PricingTrayPlans
-          tag="Free Trial"
+          tag="Email liobot56@gmail.com and we'll send you Lio free · Windows · Beta · Bring your own OpenAI key"
           title="Lio Beta"
           highlight="Access"
           description="Start designing 3D printable parts on your Windows PC with AI today."
@@ -251,8 +252,8 @@ export default function HomePage() {
                 "Cancel anytime"
               ],
               cta: {
-                text: "Try Lio free",
-                href: "#statement-dark-panel-board-1"
+                text: "Email us to get Lio free",
+                href: "mailto:liobot56@gmail.com?subject=Send%20me%20Lio"
               }
             }
           ]}
@@ -296,7 +297,7 @@ export default function HomePage() {
             },
             {
               title: "Where do I report bugs or ask questions?",
-              description: "If you encounter any issues or have feedback, send an email directly to support@lio.app."
+              description: "If you encounter any issues or have feedback, send an email directly to liobot56@gmail.com."
             }
           ]}
           help={{
@@ -305,7 +306,7 @@ export default function HomePage() {
             description: "Lauren Morales from our team is ready to help you get started.",
             cta: {
               text: "Email Support",
-              href: "mailto:support@lio.app"
+              href: "mailto:liobot56@gmail.com?subject=Send%20me%20Lio"
             },
             imageSrc: "https://img.b2bpic.net/free-photo/portrait-young-office-worker-woman-sitting-office-desk-using-laptop-computer-looking-camera-smiling-cheerfully-working-bright-office_141793-21260.jpg",
             imageAlt: "Portrait of young office worker woman sitting at office desk using laptop computer looking at camera smiling cheerfully working in bright office"
