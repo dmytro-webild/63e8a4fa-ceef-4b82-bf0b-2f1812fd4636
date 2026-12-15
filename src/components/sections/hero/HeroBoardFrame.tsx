@@ -18,6 +18,7 @@ type HeroBoardFrameProps = {
   description?: string;
   primaryButton?: Button;
   secondaryButton?: Button;
+  smallLine?: string;
   imageSrc: string;
   imageAlt?: string;
   kpis?: Kpi[];
@@ -77,6 +78,7 @@ const HeroBoardFrame = ({
   description,
   primaryButton,
   secondaryButton,
+  smallLine,
   imageSrc,
   imageAlt = "",
   kpis = [],
@@ -104,7 +106,7 @@ const HeroBoardFrame = ({
         {tag && (
           <motion.div {...appear(24, 0)} className="flex max-w-full items-center gap-[0.5rem] rounded-full bg-card px-[0.875rem] py-[0.375rem] text-card-foreground">
             <List aria-hidden="true" className="size-4 shrink-0 opacity-75" strokeWidth={1.5} />
-            <p className="truncate text-[length:var(--text-label)] leading-[1.5]">{tag}</p>
+            <p className="text-[length:var(--text-label)] leading-[1.5] text-balance">{tag}</p>
           </motion.div>
         )}
 
@@ -123,17 +125,26 @@ const HeroBoardFrame = ({
           </motion.p>
         )}
 
-        {(primaryButton || secondaryButton) && (
-          <motion.div {...appear(48, 0.6)} className="mt-[clamp(1.75rem,3.4vw,3rem)] flex flex-wrap items-center justify-center gap-x-[1rem] gap-y-[1.25rem]">
-            {primaryButton && (
-              <a href={primaryButton.href} className="btn-primary btn-lg">
-                {primaryButton.text}
-              </a>
+        {(primaryButton || secondaryButton || smallLine) && (
+          <motion.div {...appear(48, 0.6)} className="mt-[clamp(1.75rem,3.4vw,3rem)] flex flex-col items-center justify-center gap-[1rem]">
+            {(primaryButton || secondaryButton) && (
+              <div className="flex flex-wrap items-center justify-center gap-x-[1rem] gap-y-[1.25rem]">
+                {primaryButton && (
+                  <a href={primaryButton.href} className="btn-primary btn-lg">
+                    {primaryButton.text}
+                  </a>
+                )}
+                {secondaryButton && (
+                  <a href={secondaryButton.href} className="btn-secondary btn-lg bg-card">
+                    {secondaryButton.text}
+                  </a>
+                )}
+              </div>
             )}
-            {secondaryButton && (
-              <a href={secondaryButton.href} className="btn-secondary btn-lg bg-card">
-                {secondaryButton.text}
-              </a>
+            {smallLine && (
+              <p className="text-[length:var(--text-small)] text-muted-foreground text-balance max-w-2xl">
+                {smallLine}
+              </p>
             )}
           </motion.div>
         )}
